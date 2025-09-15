@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Midterm Challenge</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- SVG Logo -->
+    <header id="top">
+        <div class="logo">
+            <svg width="100" height="50">
+                <text x="0" y="30" font-size="30" fill="green">palestine</text>
+            </svg>
+        </div>
+
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+            <a href="#top">Top</a>
+            <a href="#intro">Introduction</a>
+            <a href="#palestine">Palestine</a>
+            <a href="#contact">Contact</a>
+            <a href="#footer">Bottom</a>
+        </nav>
+
+        <!-- Tab Bar (tablet) -->
+        <div class="tab-bar">Tab Bar</div>
+
+        <!-- Hamburger Menu (mobile) -->
+        <div class="hamburger-menu">☰</div>
+    </header>
+
+    <!-- Introduction Section -->
+    <section id="intro" class="intro-section">
+        <h1>Build Your Mindset</h1>
+        <p>This section covers half of the laptop screen.</p>
+    </section>
+
+    <!-- Cards of Palestine -->
+    <section id="palestine" class="cards-section">
+        <h2>Palestine Governorates</h2>
+        <div class="cards">
+            <!-- Example Card -->
+            <div class="card">
+                <img width="300" height="300"
+                    src="https://res.klook.com/image/upload/w_1265,h_785,c_fill,q_85/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/hec10j2jqxzutc20yilt.webp"
+                    alt="Bethlehem">
+                <h3>Bethlehem</h3>
+        <p>Bethlehem is a historic city in Palestine, famous as the birthplace of Jesus Christ. It is home to the Church of the Nativity, a significant religious and cultural landmark attracting visitors worldwide.</p>
+      </div>
+      <!-- Add other governorates in the same way -->
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id=" contact" class="contact-section">
+                <h2>Contact Me</h2>
+                <form>
+                    <input type="text" name="name" placeholder="Name" required />
+                    <input type="text" name="subject" placeholder="Subject" required />
+                    <input type="tel" name="phone" placeholder="Phone" pattern="[0-9]+" required />
+                    <input type="email" name="email" placeholder="Email (@ftu.ac.th only)" pattern=".+@ftu\.ac\.th"
+                        required />
+                    <input type="password" name="secret" placeholder="Secret Word"
+                        pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[\W_]).{8,}" required />
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+    <!-- Go to Top Button -->
+    <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="top-btn">↑ Top</button>
+
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  padding: 10px;
+}
+
+.navbar, .tab-bar, .hamburger-menu {
+  display: none;
+  padding: 10px;
+}
+
+.navbar a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.intro-section {
+  height: 50vh;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+
+.cards-section {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card {
+  width: 200px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.contact-section {
+  padding: 20px;
+  background-color: #eee;
+}
+
+form input, form textarea {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+.top-btn {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  padding: 10px;
+}
+
+/* Devices: Show/hide elements based on screen size */
+@media (min-width: 1024px) {
+  .navbar {
+    display: block;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .tab-bar {
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  .hamburger-menu {
+    display: block;
+  }
+}
